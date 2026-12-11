@@ -32,6 +32,12 @@ The ClearPath dashboard provides a centralized overview of academic performance,
 
 ![ClearPath Dashboard](screenshots/dashboard.png)
 
+### Login Page
+
+Secure login interface for authenticated access to the ClearPath platform.
+
+![ClearPath Login](screenshots/login.png)
+
 ## Key Features
 
 ### 1. Secure Authentication

@@ -355,6 +355,10 @@ GitHub: [@Sanika36](https://github.com/Sanika36)
 
 ---
 
-\<p align="center">   \<b>ClearPath – Track Your Progress. Identify Your Challenges. Build Your Academic Future.\</b> \</p>
+<p align="center">
+  <b>ClearPath – Track Your Progress. Identify Your Challenges. Build Your Academic Future.</b>
+</p>
 
-\<p align="center">   If you find this project interesting, consider giving it a ⭐ on GitHub! \</p>
+<p align="center">
+  If you find this project interesting, consider giving it a ⭐ on GitHub!
+</p>

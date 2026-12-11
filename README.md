@@ -11,9 +11,9 @@ A full-stack academic analytics platform designed to help students monitor their
 
 ---
 
-## Overview
 
 ## Overview
+
 
 **ClearPath** is an academic performance monitoring and backlog recovery platform that helps students understand their academic progress and take steps toward improvement.
 

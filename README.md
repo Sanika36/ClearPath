@@ -50,6 +50,12 @@ ClearPath provides visual insights into academic performance, semester progress,
 
 ![Academic Risk Analysis](screenshots/analytics-risk.png)
 
+### Backlog Management
+
+The backlog management module helps students monitor pending and cleared subjects and track their academic recovery progress.
+
+![Backlog Management](screenshots/backlogs.png)
+
 ## Key Features
 
 ### 1. Secure Authentication

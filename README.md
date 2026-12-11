@@ -1,3 +1,4 @@
+![ClearPath Banner](screenshots/clearpath-banner.png)
 # ClearPath – Intelligent Academic Analytics & Backlog Recovery Platform
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)

@@ -60,7 +60,7 @@ The backlog management module helps students monitor pending and cleared subject
 
 The academic information module allows students to maintain their academic profile, semester details, and backlog information through a structured setup process.
 
-![Academic Information](screenshots/academic-information.png)
+![Academic Information](screenshots/academics-info.png)
 
 ## Key Features
 

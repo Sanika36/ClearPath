@@ -349,7 +349,7 @@ Building ClearPath provided practical experience in:
 
 **Sanika Naringe**
 
-Computer Science Engineering
+Computer Science and Engineering
 
 GitHub: [@Sanika36](https://github.com/Sanika36)
 

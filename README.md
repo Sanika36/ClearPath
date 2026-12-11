@@ -38,6 +38,18 @@ Secure login interface for authenticated access to the ClearPath platform.
 
 ![ClearPath Login](screenshots/login.png)
 
+### Academic Analytics
+
+ClearPath provides visual insights into academic performance, semester progress, and academic risk indicators.
+
+**Academic Performance Analytics**
+
+![Academic Performance Analytics](screenshots/analytics.png)
+
+**Academic Risk Analysis**
+
+![Academic Risk Analysis](screenshots/analytics-risk.png)
+
 ## Key Features
 
 ### 1. Secure Authentication

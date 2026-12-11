@@ -23,6 +23,15 @@ ClearPath addresses these challenges by providing a centralized platform where s
 
 The platform combines a **Spring Boot REST API backend** with a **React frontend** to provide an organized and interactive academic management experience.
 
+
+## Application Screenshots
+
+### Dashboard
+
+The ClearPath dashboard provides a centralized overview of academic performance, backlog status, academic risk, and recommended study plans.
+
+![ClearPath Dashboard](screenshots/dashboard.png)
+
 ## Key Features
 
 ### 1. Secure Authentication

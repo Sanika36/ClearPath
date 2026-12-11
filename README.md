@@ -1,12 +1,17 @@
 # ClearPath – Intelligent Academic Analytics & Backlog Recovery Platform
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/REST_API-02569B?style=for-the-badge](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)" /> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-\<p align="center">   \<b>Turning Academic Challenges into Actionable Recovery Plans.\</b> \</p>
+### Turning Academic Challenges into Actionable Recovery Plans.
 
-\<p align="center">   A full-stack academic analytics platform designed to help students monitor their academic performance, identify academic risks, manage backlogs, and make informed decisions through data-driven insights. \</p>
+A full-stack academic analytics platform designed to help students monitor their academic performance, identify academic risks, manage backlogs, and make informed decisions through data-driven insights.
 
 ---
+
+## Overview
 
 ## Overview
 

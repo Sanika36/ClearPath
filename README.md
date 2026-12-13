@@ -24,6 +24,12 @@ ClearPath addresses these challenges by providing a centralized platform where s
 
 The platform combines a **Spring Boot REST API backend** with a **React frontend** to provide an organized and interactive academic management experience.
 
+## 🌐 Live Demo
+
+- **Frontend:** https://clearpath-jvh6.onrender.com
+- **Backend API (Swagger):** https://clearpath-backend-8i5n.onrender.com/swagger-ui/index.html
+
+The application is deployed using Render, with Neon PostgreSQL as the production database.
 
 ## Application Screenshots
 

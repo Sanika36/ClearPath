@@ -240,7 +240,7 @@ cd ClearPath
 Create a PostgreSQL database for ClearPath.
 
 ```sql
-CREATE DATABASE clearpath;
+CREATE DATABASE clearpath_db;
 ```
 
 Configure your database connection and credentials in the backend application configuration.
@@ -256,6 +256,21 @@ Navigate to the backend directory.
 ```bash
 cd backend
 ```
+
+#### Environment Variables
+
+Configure the following environment variables before running the backend:
+
+| Variable | Description |
+|---|---|
+| `DB_URL` | PostgreSQL JDBC connection URL |
+| `DB_USERNAME` | PostgreSQL username |
+| `DB_PASSWORD` | PostgreSQL password |
+| `JWT_SECRET` | Base64-encoded secret key used for JWT authentication |
+
+For local development, the database URL should point to your local `clearpath_db` database.
+
+**Note:** Never commit actual database passwords or JWT secrets to GitHub.
 
 On Windows:
 
